@@ -1,0 +1,14 @@
+# Evaluation-only config
+# Usage: forge eval --config configs/eval_default.yaml
+
+base_model: meta-llama/Llama-3.1-8B-Instruct
+dataset: test_data.jsonl
+output_dir: ./eval_output
+method: qlora
+format: chatml
+
+# Eval won't train — these are placeholders
+skip_stages:
+  - data
+  - train
+  - export
